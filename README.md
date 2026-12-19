@@ -25,7 +25,7 @@ Dự án trình bày quá trình **tính chọn phần tử mạch lực**, **m�
 | :--- | :--- |
 | **Đơn vị** | Trường Điện – Điện tử, Đại học Bách khoa Hà Nội (HUST) |
 | **Môn học** | Thiết kế Điện tử Công suất |
-| **Giảng viên hướng dẫn** | GS. Trần Trọng Minh |
+| **Giảng viên hướng dẫn** | PGS. Trần Trọng Minh |
 | **Sinh viên thực hiện** | Nguyễn Huy Hoàng Bách |
 | **Thời gian** | 11/2026 |
 
@@ -207,7 +207,7 @@ This project presents the complete **power stage component selection**, **state-
 | :--- | :--- |
 | **Institution** | School of Electrical and Electronic Engineering, Hanoi University of Science and Technology (HUST) |
 | **Course** | Power Electronics Design (*Thiết kế Điện tử Công suất*) |
-| **Supervisor** | Prof. Tran Trong Minh (*GS. Trần Trọng Minh*) |
+| **Supervisor** | Assoc. Prof. Tran Trong Minh (*PGS. Trần Trọng Minh*) |
 | **Author** | Nguyen Huy Hoang Bach (*Nguyễn Huy Hoàng Bách*) |
 | **Date** | 11/2026 |
 
