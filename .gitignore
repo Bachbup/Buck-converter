@@ -1,0 +1,18 @@
+# MATLAB / Simulink temporary & generated files
+*.asv
+*.autosave
+*.m~
+*.slx.autosave
+*.slx.r20*
+*.slxc
+*.mex*
+slprj/
+codegen/
+
+# OS & Office temporary files
+~$*.pptx
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini
