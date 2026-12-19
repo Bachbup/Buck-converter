@@ -110,11 +110,11 @@ $$G_{voc}(s) = \frac{\tilde{v}_o(s)}{\tilde{i}_L(s)} = \frac{5\,(0.9 \times 10^{
   <tr>
     <td align="center" width="50%">
       <img src="images/bode_current_loop.png" alt="Biểu đồ Bode vòng dòng điện"><br>
-      <em>Biểu đồ Bode vòng dòng điện ($G_{id}$, $G_{id}G_{pic}$, Closed)</em>
+      <em>Biểu đồ Bode vòng dòng điện (G<sub>id</sub>, G<sub>id</sub>G<sub>pic</sub>, Closed)</em>
     </td>
     <td align="center" width="50%">
       <img src="images/bode_voltage_loop.png" alt="Biểu đồ Bode vòng điện áp"><br>
-      <em>Biểu đồ Bode vòng điện áp ($G_{voc}$, $G_{voc}G_{piv}$, Closed)</em>
+      <em>Biểu đồ Bode vòng điện áp (G<sub>voc</sub>, G<sub>voc</sub>G<sub>piv</sub>, Closed)</em>
     </td>
   </tr>
 </table>
@@ -150,27 +150,27 @@ $$G_{voc}(s) = \frac{\tilde{v}_o(s)}{\tilde{i}_L(s)} = \frac{5\,(0.9 \times 10^{
 
 <br>
 
-**Kịch bản 1: Thay đổi điện áp đặt $3\text{ V} \to 5\text{ V}$**
+**Kịch bản 1: Thay đổi điện áp đặt 3 V → 5 V**
 <table>
   <tr>
-    <td align="center" width="50%"><img src="images/sim_scenario1_current.png" alt="KB1 dòng điện"><br><em>Dòng điện cuộn cảm $i_L$</em></td>
-    <td align="center" width="50%"><img src="images/sim_scenario1_voltage.png" alt="KB1 điện áp"><br><em>Điện áp đầu ra $v_o$</em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario1_current.png" alt="KB1 dòng điện"><br><em>Dòng điện cuộn cảm i<sub>L</sub></em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario1_voltage.png" alt="KB1 điện áp"><br><em>Điện áp đầu ra v<sub>o</sub></em></td>
   </tr>
 </table>
 
-**Kịch bản 2: Thay đổi tải đột ngột $+1\text{ A}$ (từ $4\text{ ms}$ đến $8\text{ ms}$)**
+**Kịch bản 2: Thay đổi tải đột ngột +1 A (từ 4 ms đến 8 ms)**
 <table>
   <tr>
-    <td align="center" width="50%"><img src="images/sim_scenario2_current.png" alt="KB2 dòng điện"><br><em>Dòng điện cuộn cảm $i_L$</em></td>
-    <td align="center" width="50%"><img src="images/sim_scenario2_voltage.png" alt="KB2 điện áp"><br><em>Điện áp đầu ra $v_o$</em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario2_current.png" alt="KB2 dòng điện"><br><em>Dòng điện cuộn cảm i<sub>L</sub></em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario2_voltage.png" alt="KB2 điện áp"><br><em>Điện áp đầu ra v<sub>o</sub></em></td>
   </tr>
 </table>
 
-**Kịch bản 3: Nguồn đầu vào có nhiễu hình sin $10\%\,V_{in}$ ($100\text{ Hz}$)**
+**Kịch bản 3: Nguồn đầu vào có nhiễu hình sin 10% V<sub>in</sub> (100 Hz)**
 <table>
   <tr>
-    <td align="center" width="50%"><img src="images/sim_scenario3_current.png" alt="KB3 dòng điện"><br><em>Dòng điện cuộn cảm $i_L$</em></td>
-    <td align="center" width="50%"><img src="images/sim_scenario3_voltage.png" alt="KB3 điện áp"><br><em>Điện áp đầu ra $v_o$</em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario3_current.png" alt="KB3 dòng điện"><br><em>Dòng điện cuộn cảm i<sub>L</sub></em></td>
+    <td align="center" width="50%"><img src="images/sim_scenario3_voltage.png" alt="KB3 điện áp"><br><em>Điện áp đầu ra v<sub>o</sub></em></td>
   </tr>
 </table>
 
